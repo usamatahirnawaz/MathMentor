@@ -1,0 +1,7 @@
+{
+  "name": "AI MathMentor",
+  "description": "An intelligent math tutor that provides step-by-step solutions and explanations for any mathematical problem.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
